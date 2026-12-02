@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FRAUD – made with no asset</title>
+<link href="https://fonts.googleapis.com/css2?family=Rammetto+One&family=Space+Mono&family=Instrument+Serif&family=Archivo+Black&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="stage" id="stage">
+<svg class="art" viewBox="0 0 736 521" preserveAspectRatio="none" aria-hidden="true">
+  <!-- wavy outlines -->
+  <path class="wave" d="M60 0C20 40 110 90 90 150C70 215 -10 200 20 270C45 330 120 340 80 400C45 450 0 460 -10 480"/>
+  <path class="wave w2" d="M0 100C30 120 40 160 10 200C-15 235 40 270 70 300"/>
+  <path class="wave w3" d="M80 -10C110 30 60 80 95 130"/>
+  <path class="wave" d="M650 0C690 30 640 70 670 110C705 150 760 120 745 90"/>
+  <path class="wave w2" d="M736 140C690 150 650 190 690 230C730 270 660 290 640 320C615 365 700 380 736 360"/>
+  <path class="wave w3" d="M620 160C660 175 640 215 600 215"/>
+  <path class="wave" d="M590 521C610 480 660 470 690 440C720 410 700 380 736 400"/>
+  <!-- panel -->
+  <rect class="panel" x="108" y="155" width="513" height="190"/>
+  <!-- pixel shapes -->
+  <g class="px p1"><rect x="66" y="120" width="12" height="12"/><rect x="78" y="112" width="42" height="12"/><rect x="66" y="132" width="54" height="12"/><rect x="66" y="144" width="30" height="12"/><rect x="96" y="144" width="12" height="18"/></g>
+  <g class="px p2"><rect x="620" y="345" width="30" height="12"/><rect x="606" y="357" width="52" height="14"/><rect x="620" y="371" width="38" height="12"/></g>
+  <g class="px p3"><rect x="440" y="366" width="38" height="12"/><rect x="458" y="378" width="24" height="12"/><rect x="468" y="390" width="12" height="14"/></g>
+  <g class="px p4"><rect x="196" y="464" width="22" height="12"/><rect x="108" y="476" width="30" height="10"/><rect x="180" y="476" width="130" height="14"/><rect x="108" y="490" width="250" height="16"/><rect x="108" y="506" width="270" height="15"/><rect x="340" y="476" width="14" height="10"/></g>
+  <!-- ribbons -->
+  <path class="ribbon k" d="M72 262C100 270 130 255 160 262"/>
+  <path class="ribbon w" d="M72 262C100 270 130 255 160 262"/>
+  <path class="ribbon k" d="M540 232C590 215 620 190 665 205"/>
+  <path class="ribbon w" d="M540 232C590 215 620 190 665 205"/>
+  <!-- balloon letters -->
+  <g class="cluster" id="cluster"><g transform="translate(-14 0)"><defs><path id="lF" d="M140 182V318M140 182H214M140 248H202"/><path id="lR" d="M245 318V182H290C324 182 324 250 290 250H245M282 250L320 318"/><path id="lA" d="M345 318L380 182L415 318M360 270H400"/><path id="lU" d="M442 182V285C442 335 512 335 512 285V182"/><path id="lD" d="M542 182V318M542 182H560C628 182 628 318 560 318H542"/></defs><g class="bw" style="--i:0"><use href="#lF" class="ko"/><use href="#lF" class="bl"/><use href="#lF" class="hh" transform="translate(-7 -8)"/></g><g class="bw" style="--i:2"><use href="#lR" class="ko"/><use href="#lR" class="bl"/><use href="#lR" class="hh" transform="translate(-7 -8)"/></g><g class="bw" style="--i:4"><use href="#lA" class="ko"/><use href="#lA" class="bl"/><use href="#lA" class="hh" transform="translate(-7 -8)"/></g><g class="bw" style="--i:6"><use href="#lU" class="ko"/><use href="#lU" class="bl"/><use href="#lU" class="hh" transform="translate(-7 -8)"/></g><g class="bw" style="--i:8"><use href="#lD" class="ko"/><use href="#lD" class="bl"/><use href="#lD" class="hh" transform="translate(-7 -8)"/></g></g></g>
+  <!-- flower, starburst, sparkles -->
+  <g class="flower"><g fill="#fff" stroke="#000" stroke-width="3"><circle cx="112" cy="156" r="9"/><circle cx="126" cy="162" r="9"/><circle cx="104" cy="170" r="9"/><circle cx="124" cy="178" r="9"/><circle cx="114" cy="168" r="10" stroke="none"/></g></g>
+  <polygon class="spin" id="burst" fill="#fff" stroke="#000" stroke-width="3" points=""/>
+  <g class="twinkle" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.8"><path d="M303 54l5 11 11 5-11 5-5 11-5-11-11-5 11-5z"/></g>
+  <g class="twinkle" style="animation-delay:1.2s" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.8"><path d="M436 95l4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/></g>
+</svg>
+
+<nav class="rv" style="--d:.1s" aria-label="Main">
+  <a class="pill" href="#home">HOME</a><a class="pill" href="#about">ABOUT ME</a><a class="pill" href="#project">PROJECT</a>
+</nav>
+<div class="tools rv" style="--d:.2s">
+  <label class="search"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="8" cy="8" r="6"/><path d="M13 13l5 5" stroke-linecap="round"/></svg><input placeholder="search here" aria-label="Search"></label>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
+</div>
+<div class="menu" id="menu"><a href="#photo">Photo graph</a><a href="#video">Video edit</a><a href="#design">Graphic design</a><a href="#illus">Illustration</a></div>
+
+<div class="ov logo rv" style="--d:.3s">
+  <b aria-label="MUBAC"><span style="--i:0">M</span><span style="--i:1">U</span><span style="--i:2">B</span><span style="--i:3">A</span><span style="--i:4">C</span><span style="--i:5">!</span></b>
+  <small>made with no asset</small>
+</div>
+<div class="ov serif t-right rv" style="--d:.9s">Photo Graph<br>Video Edit</div>
+<div class="ov serif t-left rv" style="--d:1s">Graphic Design<br>Illustration</div>
+<div class="ov year rv" style="--d:1.2s" aria-label="2022 until 2024">
+  <span class="big">20</span>
+  <span class="sm"><em><b id="y1">22</b> <span>until</span></em><em id="y2">24</em></span>
+</div>
+<div class="ov tag rv" style="--d:1.4s">/GAMEMODE CREATIVE</div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
